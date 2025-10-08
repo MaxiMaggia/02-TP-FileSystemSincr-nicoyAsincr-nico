@@ -1,0 +1,17 @@
+{
+  "type": "module",
+  "name": "02-tp-filesystemsincr-nicoyasincr-nico",
+  "version": "1.0.0",
+  "description": "",
+  "main": "ms.js",
+  "scripts": {
+    "ms": "node ms.js",
+    "mac": "node mac.js",
+    "maptc": "node maptc.js",
+    "mapaa": "node mapaa.js",
+    "test": "npm run ms && npm run mac && npm run maptc && npm run mapaa"
+  },
+  "keywords": [],
+  "author": "MM",
+  "license": "MIT"
+}
